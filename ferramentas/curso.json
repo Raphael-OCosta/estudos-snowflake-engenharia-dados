@@ -1,0 +1,5 @@
+{"pkg_praticar": "meu_snowflake", "pkg_resolvidos": "gabarito_snowflake",
+ "livro": "Snowflake para Engenharia de Dados", "subtitulo": "O melhor de Snowflake: The Definitive Guide (Joyce Kay Avila, O'Reilly) e Snowflake Data Engineering (Maja Ferle, Manning), praticado numa conta trial",
+ "lema": "Menos leitura, mais construção: a Distribuidora Vitta migra o armazém de dados para o Snowflake e você faz tudo numa conta real: custo sob controle, cargas, JSON, Time Travel e clone, streams e tasks, dynamic tables, Snowpark, desempenho, governança, compartilhamento, IA com Cortex e CI num clone.",
+ "pasta": "snowflake_engenharia_dados", "pdf": "OneDrive/Livros/Ebooks Data Science/Enviados para vscode (os dois PDFs)",
+ "extra_html": "", "desafios": []}

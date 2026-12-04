@@ -1,0 +1,10 @@
+ipykernel
+pip
+snowflake-connector-python[pandas]>=3.12
+snowflake-snowpark-python>=1.25
+cryptography
+sqlglot
+pandas
+pyarrow
+nbclient
+nbformat

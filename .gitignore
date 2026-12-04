@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+gabarito_snowflake/
+dados_locais/
+saidas/
+*.p8
+*.pem
+connections.toml
